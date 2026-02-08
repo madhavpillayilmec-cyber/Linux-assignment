@@ -1,0 +1,98 @@
+1. Directory Creation
+
+mkdir ev4 → Created directory ev4
+
+cd ev4 → Entered ev4
+
+mkdir 16 → Created directory 16
+
+cd 16 → Entered 16
+
+Current Path: /home/athul/ev4/16
+
+2. Directory Navigation
+
+cd - → Switched to previous directory
+
+cd . → Stayed in same directory
+
+cd .. → Moved to parent directory
+
+cd ~ → Moved to Home directory
+
+cd / → Moved to Root directory
+
+ls -l → Listed files and folders
+
+pwd → Displayed current path
+
+cd /media → Entered media directory
+
+cd ~/ev4/16 → Returned to working folder
+
+3. File and Folder Operations
+
+mkdir emptydummy dummy → Created directories
+
+cd dummy → Entered dummy
+
+touch file1 file2 → Created files
+
+rm -i file2 → Deleted file2
+
+cd .. → Returned to parent directory
+
+rmdir emptydummy → Deleted empty directory
+
+rm -r dummy → Deleted non-empty directory
+
+4. File Content & Redirection
+
+cat > file1.txt → Added text to file1
+
+cat > file2.txt → Added text to file2
+
+cat > file3.txt → Added text to file3
+
+cat file1.txt file2.txt > file_combined.txt
+→ Combined files
+
+cat file3.txt >> file_combined.txt
+→ Appended content
+
+grep -i hello file*
+→ Searched word hello in files
+
+cp file1.txt ~/ev4
+→ Copied file
+
+mv file_combined.txt combined
+→ Renamed file
+
+5. File Permissions (chmod)
+
+chmod u+x file.sh → Gave execute permission to owner
+
+chmod g-w file.txt → Removed write permission from group
+
+chmod a+r file.txt → Gave read permission to all
+
+chmod 754 file.txt → Set numeric permissions
+
+chmod 600 file.txt → Owner only access
+
+chmod 777 combined → Full permission to everyone
+
+6. User Management
+
+sudo useradd alice → Created user
+
+sudo passwd alice → Set password
+
+sudo userdel alice → Deleted user
+
+7. User Communication
+
+write alice → Sent message to user
+
+mesg y / mesg n → Enabled / disabled messages
