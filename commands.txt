@@ -4,11 +4,11 @@ mkdir ev4 → Created directory ev4
 
 cd ev4 → Entered ev4
 
-mkdir 16 → Created directory 16
+mkdir 69 → Created directory 69
 
-cd 16 → Entered 16
+cd 69 → Entered 69
 
-Current Path: /home/athul/ev4/16
+Current Path: /home/Madhav p/ev4/69
 
 2. Directory Navigation
 
